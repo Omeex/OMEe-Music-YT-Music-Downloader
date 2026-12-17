@@ -1,0 +1,1 @@
+pyinstaller --noconsole --onedir omee_music.py
